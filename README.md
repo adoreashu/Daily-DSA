@@ -32,6 +32,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/adoreashu/Daily-DSA/tree/main/1807-evaluate-the-bracket-pairs-of-a-string/) | Medium |
 | [1872-stone-game-viii](https://github.com/adoreashu/Daily-DSA/tree/main/1872-stone-game-viii/) | Hard |
 | [2029-stone-game-ix](https://github.com/adoreashu/Daily-DSA/tree/main/2029-stone-game-ix/) | Medium |
+| [2088-count-fertile-pyramids-in-a-land](https://github.com/adoreashu/Daily-DSA/tree/main/2088-count-fertile-pyramids-in-a-land/) | Hard |
 | [2089-find-target-indices-after-sorting-array](https://github.com/adoreashu/Daily-DSA/tree/main/2089-find-target-indices-after-sorting-array/) | Easy |
 | [2091-removing-minimum-and-maximum-from-array](https://github.com/adoreashu/Daily-DSA/tree/main/2091-removing-minimum-and-maximum-from-array/) | Medium |
 | [2097-valid-arrangement-of-pairs](https://github.com/adoreashu/Daily-DSA/tree/main/2097-valid-arrangement-of-pairs/) | Hard |
@@ -292,6 +293,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/adoreashu/Daily-DSA/tree/main/1569-number-of-ways-to-reorder-array-to-get-same-bst/) | Hard |
 | [1621-number-of-sets-of-k-non-overlapping-line-segments](https://github.com/adoreashu/Daily-DSA/tree/main/1621-number-of-sets-of-k-non-overlapping-line-segments/) | Medium |
 | [1872-stone-game-viii](https://github.com/adoreashu/Daily-DSA/tree/main/1872-stone-game-viii/) | Hard |
+| [2088-count-fertile-pyramids-in-a-land](https://github.com/adoreashu/Daily-DSA/tree/main/2088-count-fertile-pyramids-in-a-land/) | Hard |
 | [2267-check-if-there-is-a-valid-parentheses-string-path](https://github.com/adoreashu/Daily-DSA/tree/main/2267-check-if-there-is-a-valid-parentheses-string-path/) | Hard |
 | [2472-maximum-number-of-non-overlapping-palindrome-substrings](https://github.com/adoreashu/Daily-DSA/tree/main/2472-maximum-number-of-non-overlapping-palindrome-substrings/) | Hard |
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/adoreashu/Daily-DSA/tree/main/2911-minimum-changes-to-make-k-semi-palindromes/) | Hard |
@@ -384,6 +386,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0835-image-overlap](https://github.com/adoreashu/Daily-DSA/tree/main/0835-image-overlap/) | Medium |
 | [1254-number-of-closed-islands](https://github.com/adoreashu/Daily-DSA/tree/main/1254-number-of-closed-islands/) | Medium |
 | [1267-count-servers-that-communicate](https://github.com/adoreashu/Daily-DSA/tree/main/1267-count-servers-that-communicate/) | Medium |
+| [2088-count-fertile-pyramids-in-a-land](https://github.com/adoreashu/Daily-DSA/tree/main/2088-count-fertile-pyramids-in-a-land/) | Hard |
 | [2267-check-if-there-is-a-valid-parentheses-string-path](https://github.com/adoreashu/Daily-DSA/tree/main/2267-check-if-there-is-a-valid-parentheses-string-path/) | Hard |
 | [3568-minimum-moves-to-clean-the-classroom](https://github.com/adoreashu/Daily-DSA/tree/main/3568-minimum-moves-to-clean-the-classroom/) | Medium |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/adoreashu/Daily-DSA/tree/main/3619-count-islands-with-total-value-divisible-by-k/) | Medium |
