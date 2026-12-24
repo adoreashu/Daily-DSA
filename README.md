@@ -208,6 +208,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0189-rotate-array](https://github.com/adoreashu/Daily-DSA/tree/main/0189-rotate-array/) | Medium |
+| [0319-bulb-switcher](https://github.com/adoreashu/Daily-DSA/tree/main/0319-bulb-switcher/) | Medium |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/adoreashu/Daily-DSA/tree/main/0453-minimum-moves-to-equal-array-elements/) | Medium |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/adoreashu/Daily-DSA/tree/main/0462-minimum-moves-to-equal-array-elements-ii/) | Medium |
 | [0836-rectangle-overlap](https://github.com/adoreashu/Daily-DSA/tree/main/0836-rectangle-overlap/) | Easy |
@@ -591,4 +592,8 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [2097-valid-arrangement-of-pairs](https://github.com/adoreashu/Daily-DSA/tree/main/2097-valid-arrangement-of-pairs/) | Hard |
+## Brainteaser
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0319-bulb-switcher](https://github.com/adoreashu/Daily-DSA/tree/main/0319-bulb-switcher/) | Medium |
 <!---LeetCode Topics End-->
